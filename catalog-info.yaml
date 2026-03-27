@@ -1,0 +1,18 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: bit-mod-ejemplo-aplicacionfinanzas
+  title: APLICACIONFINANZAS — EJEMPLO
+  description: aplicacion de finanzas
+  annotations:
+    github.com/project-slug: crlsquilumba/BIT-MOD-EJEMPLO-APLICACIONFINANZAS
+  labels:
+    bit-cliente: ejemplo
+    bit-pais: ec
+    bit-tipo: mod
+spec:
+  type: website
+  lifecycle: experimental
+  owner: user:default/crlsquilumba
+  domain: modernizacion
+  system: APLICACION DE FINANZAS
